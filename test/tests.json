@@ -1,0 +1,10 @@
+{
+    "nya-yao": {
+        "input": "nya-yao-input.txt",
+        "mode": "nya-yao"
+    },
+    "yao-nya": {
+        "input": "yao-nya-input.txt",
+        "mode": "yao-nya"
+    }
+}
