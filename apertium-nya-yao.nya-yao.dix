@@ -21,6 +21,19 @@
     <sdef n="adj"             c="Adjective"/>
     <sdef n="prn"             c="Pronoun"/>
 
+    <sdef n="cl1"             c="Noun class 1/2"/>
+    <sdef n="cl1a"            c="Noun class 1a/2"/>
+    <sdef n="cl3"             c="Noun class 3/4"/>
+    <sdef n="cl5"             c="Noun class 5/6"/>
+    <sdef n="cl7"             c="Noun class 7/8"/>
+    <sdef n="cl9"             c="Noun class 9/10"/>
+    <sdef n="cl9a"            c="Noun class 9/6"/>
+    <sdef n="cl11"            c="Noun class 11"/>
+    <sdef n="cl14"            c="Noun class 14"/>
+    <sdef n="cl16"            c="Noun class 16"/>
+    <sdef n="cl17"            c="Noun class 17"/>
+    <sdef n="cl18"            c="Noun class 18"/>
+
     <sdef n="attr"            c="Attributive"/>
     <sdef n="top"             c="Toponym"/>
     <sdef n="ant"             c="Anthroponym"/>
@@ -97,10 +110,244 @@
 
    <section id="main" type="standard">
       <!-- Define entries within <e> here. -->
-      <!-- example:
-           <e><p><l>house<s n="n"/></l><r>casa<s n="n"/><s n="f"/></r></p></e>
-      -->
-
+      <e><p><l>house<s n="n"/></l><r>casa<s n="n"/></r></p></e>
+      <e><p><l>mkazi<s n="n"/><s n="cl1"/></l><r>jwamkongwe<s n="n"/><s n="cl1a"/></r></p></e>
+      <e><p><l>mwamuna<s n="n"/><s n="cl1"/></l><r>jwamlume<s n="n"/><s n="cl1a"/></r></p></e>
+      <e><p><l>munthu<s n="n"/></l><r>mundu<s n="n"/></r></p></e>
+      <e><p><l>mwana<s n="n"/></l><r>mwanace<s n="n"/></r></p></e>
+      <e><p><l>mnzanga<s n="n"/></l><r>mjangu<s n="n"/></r></p></e>
+      <e><p><l>mkazi<s n="n"/><s n="cl1"/></l><r>ŵamkwawo<s n="n"/><s n="cl1a"/></r></p></e>
+      <e><p><l>mwamuna<s n="n"/></l><r>ŵamkwangu<s n="n"/></r></p></e>
+      <e><p><l>mayi<s n="n"/></l><r>mama<s n="n"/></r></p></e>
+      <e><p><l>bambo<s n="n"/></l><r>baba<s n="n"/></r></p></e>
+      <e><p><l>cinthu<s n="n"/></l><r>cindu<s n="n"/></r></p></e>
+      <e><p><l>cinyama<s n="n"/><s n="cl7"/></l><r>cinyama<s n="n"/><s n="cl7"/></r></p></e>
+      <e><p><l>nyama<s n="n"/><s n="cl9"/></l><r>nyama<s n="n"/><s n="cl9"/></r></p></e>
+      <e><p><l>nsomba<s n="n"/></l><r>somba<s n="n"/></r></p></e>
+      <e><p><l>bere<s n="n"/></l><r>liŵele<s n="n"/></r></p></e>
+      <e><p><l>mbalame<s n="n"/><s n="cl9"/></l><r>cijuni<s n="n"/><s n="cl7"/></r></p></e>
+      <e><p><l>galu<s n="n"/><s n="cl1a"/></l><r>mbwa<s n="n"/><s n="cl9"/></r></p></e>
+      <e><p><l>nsabwe<s n="n"/><s n="cl9"/></l><r>njipi<s n="n"/><s n="cl9"/></r></p></e>
+      <e><p><l>njoka<s n="n"/><s n="cl9"/></l><r>lijoka<s n="n"/><s n="cl5"/></r></p></e>
+      <e><p><l>nyongolosi<s n="n"/><s n="cl9"/></l><r>nyongolosi<s n="n"/><s n="cl9"/></r></p></e>
+      <e><p><l>nkhalango<s n="n"/><s n="cl9"/></l><r>ukweti<s n="n"/><s n="cl14"/></r></p></e>
+      <e><p><l>ndodo<s n="n"/><s n="cl9"/></l><r>simbo<s n="n"/><s n="cl9"/></r></p></e>
+      <e><p><l>cipatso<s n="n"/><s n="cl7"/></l><r>cisogosi<s n="n"/><s n="cl7"/></r></p></e>
+      <e><p><l>mbewu<s n="n"/><s n="cl9"/></l><r>mbeju<s n="n"/><s n="cl9"/></r></p></e>
+      <e><p><l>tsamba<s n="n"/><s n="cl5"/></l><r>lisamba<s n="n"/><s n="cl5"/></r></p></e>
+      <e><p><l>mtengo<s n="n"/><s n="cl3"/></l><r>citela<s n="n"/><s n="cl7"/></r></p></e>
+      <e><p><l>mtima<s n="n"/></l><r>mtima<s n="n"/></r></p></e>
+      <e><p><l>muzu<s n="n"/></l><r>mciga<s n="n"/></r></p></e>
+      <e><p><l>khungwa<s n="n"/></l><r>likungwa<s n="n"/></r></p></e>
+      <e><p><l>duwa<s n="n"/></l><r>liluŵa<s n="n"/></r></p></e>
+      <e><p><l>udzu<s n="n"/><s n="cl14"/></l><r>linyasi<s n="n"/><s n="cl5"/></r></p></e>
+      <e><p><l>cingwe<s n="n"/><s n="cl7"/></l><r>lukonji<s n="n"/><s n="cl11"/></r></p></e>
+      <e><p><l>khungu<s n="n"/></l><r>lipende<s n="n"/></r></p></e>
+      <e><p><l>magazi<s n="n"/><s n="cl5"/></l><r>myasi<s n="n"/><s n="cl9"/></r></p></e>
+      <e><p><l>fupa<s n="n"/><s n="cl5"/></l><r>liwupa<s n="n"/><s n="cl5"/></r></p></e>
+      <e><p><l>mafuta<s n="n"/><s n="cl5"/></l><r>mawuta<s n="n"/><s n="cl9"/></r></p></e>
+      <e><p><l>mnyanga<s n="n"/><s n="cl3"/></l><r>msengo<s n="n"/><s n="cl3"/></r></p></e>
+      <e><p><l>mudzi<s n="n"/><s n="cl3"/></l><r>musi<s n="n"/><s n="cl3"/></r></p></e>
+      <e><p><l>mcila<s n="n"/><s n="cl3"/></l><r>mcila<s n="n"/><s n="cl3"/></r></p></e>
+      <e><p><l>mutu<s n="n"/><s n="cl3"/></l><r>mtwe<s n="n"/><s n="cl3"/></r></p></e>
+      <e><p><l>nthenga<s n="n"/><s n="cl9"/></l><r>ling'omba<s n="n"/><s n="cl5"/></r></p></e>
+      <e><p><l>tsitsi<s n="n"/><s n="cl9"/></l><r>umbo<s n="n"/><s n="cl9"/></r></p></e>
+      <e><p><l>mphuno<s n="n"/><s n="cl9"/></l><r>lupula<s n="n"/><s n="cl11"/></r></p></e>
+      <e><p><l>khutu<s n="n"/><s n="cl5"/></l><r>liwiwi<s n="n"/><s n="cl5"/></r></p></e>
+      <e><p><l>kamwa<s n="n"/><s n="cl5"/></l><r>pakamwa<s n="n"/><s n="cl16"/></r></p></e>
+      <e><p><l>lirime<s n="n"/><s n="cl5"/></l><r>lulimi<s n="n"/><s n="cl11"/></r></p></e>
+      <e><p><l>mwendo<s n="n"/><s n="cl3"/></l><r>lukongolo<s n="n"/><s n="cl11"/></r></p></e>
+      <e><p><l>cikhadabo<s n="n"/><s n="cl7"/></l><r>lukose<s n="n"/><s n="cl11"/></r></p></e>
+      <e><p><l>phazi<s n="n"/><s n="cl5"/></l><r>lusajo<s n="n"/><s n="cl11"/></r></p></e>
+      <e><p><l>bondo<s n="n"/><s n="cl5"/></l><r>lilungo<s n="n"/><s n="cl5"/></r></p></e>
+      <e><p><l>phiko<s n="n"/><s n="cl5"/></l><r>lipapiko<s n="n"/><s n="cl5"/></r></p></e>
+      <e><p><l>thumbo<s n="n"/><s n="cl5"/></l><r>litumbo<s n="n"/><s n="cl5"/></r></p></e>
+      <e><p><l>khosi<s n="n"/><s n="cl5"/></l><r>lukosi<s n="n"/><s n="cl11"/></r></p></e>
+      <e><p><l>dzanja<s n="n"/><s n="cl5"/></l><r>ligasa<s n="n"/><s n="cl5"/></r></p></e>
+      <e><p><l>mimba<s n="n"/><s n="cl9"/></l><r>lutumbo<s n="n"/><s n="cl11"/></r></p></e>
+      <e><p><l>ciwindi<s n="n"/><s n="cl7"/></l><r>litoga<s n="n"/><s n="cl5"/></r></p></e>
+      <e><p><l>dzuwa<s n="n"/><s n="cl5"/></l><r>lyuŵa<s n="n"/><s n="cl5"/></r></p></e>
+      <e><p><l>madzi<s n="n"/><s n="cl5"/></l><r>mesi<s n="n"/><s n="cl9"/></r></p></e>
+      <e><p><l>mwezi<s n="n"/><s n="cl3"/></l><r>mwesi<s n="n"/><s n="cl3"/></r></p></e>
+      <e><p><l>mtsinje<s n="n"/><s n="cl3"/></l><r>lusulo<s n="n"/><s n="cl11"/></r></p></e>
+      <e><p><l>mcere<s n="n"/><s n="cl3"/></l><r>njete<s n="n"/><s n="cl9"/></r></p></e>
+      <e><p><l>nyenyezi<s n="n"/><s n="cl9"/></l><r>ndondwa<s n="n"/><s n="cl9"/></r></p></e>
+      <e><p><l>mvula<s n="n"/><s n="cl9"/></l><r>ula<s n="n"/><s n="cl9"/></r></p></e>
+      <e><p><l>nyanja<s n="n"/></l><r>nyasa<s n="n"/></r></p></e>
+      <e><p><l>nyanja<s n="n"/><s n="cl9"/></l><r>mbwani<s n="n"/><s n="cl9"/></r></p></e>
+      <e><p><l>tsiku<s n="n"/><s n="cl5"/></l><r>lisiku<s n="n"/><s n="cl5"/></r></p></e>
+      <e><p><l>cando<s n="n"/><s n="cl9"/></l><r>ayesi<s n="n"/><s n="cl9"/></r></p></e>
+      <e><p><l>phulusa<s n="n"/><s n="cl5"/></l><r>liwu<s n="n"/><s n="cl9"/></r></p></e>
+      <e><p><l>fumbi<s n="n"/><s n="cl5"/></l><r>luwundu<s n="n"/><s n="cl9"/></r></p></e>
+      <e><p><l>dziko<s n="n"/><s n="cl5"/></l><r>cilambo<s n="n"/><s n="cl7"/></r></p></e>
+      <e><p><l>cipale<s n="n"/><s n="cl7"/></l><r>sinowo<s n="n"/><s n="cl9"/></r></p></e>
+      <e><p><l>nkhungu<s n="n"/><s n="cl9"/></l><r>lipundugulu<s n="n"/><s n="cl5"/></r></p></e>
+      <e><p><l>mlengalenga<s n="n"/><s n="cl18"/></l><r>kwiwunde<s n="n"/><s n="cl17"/></r></p></e>
+      <e><p><l>mphepo<s n="n"/><s n="cl9"/></l><r>mbepo<s n="n"/><s n="cl9"/></r></p></e>
+      <e><p><l>tenuti<s n="n"/><s n="cl9a"/></l><r>kompyuta<s n="n"/><s n="cl9a"/></r></p></e>
+      <e><p><l>phiri<s n="n"/></l><r>litumbi<s n="n"/></r></p></e>
+      
+      <e><p><l>msewu<s n="n"/></l><r>msewo<s n="n"/></r></p></e>
+      <e><p><l>msana<s n="n"/></l><r>mgongo<s n="n"/></r></p></e>
+      <e><p><l>mwala<s n="n"/><s n="cl3"/></l><r>liganga<s n="n"/><s n="cl5"/></r></p></e>
+      <e><p><l>mcenga<s n="n"/><s n="cl3"/></l><r>msanga<s n="n"/><s n="cl3"/></r></p></e>
+      <e><p><l>mtambo<s n="n"/><s n="cl3"/></l><r>liwunde<s n="n"/><s n="cl5"/></r></p></e>
+      <e><p><l>moto<s n="n"/><s n="cl9"/></l><r>moto<s n="n"/><s n="cl9"/></r></p></e>
+      <e><p><l>utsi<s n="n"/><s n="cl14"/></l><r>lyosi<s n="n"/><s n="cl9"/></r></p></e>
+      <e><p><l>usiku<s n="n"/><s n="cl14"/></l><r>cilo<s n="n"/><s n="cl9"/></r></p></e>
+      <e><p><l>caka<s n="n"/><s n="cl7"/></l><r>caka<s n="n"/><s n="cl7"/></r></p></e>
+      
+      <e><p><l>dzira<s n="n"/></l><r>lindanda<s n="n"/></r></p></e>
+      <e><p><l>dzina<s n="n"/></l><r>lina<s n="n"/></r></p></e>
+      <e><p><l>dzino<s n="n"/></l><r>lino<s n="n"/></r></p></e>
+      <e><p><l>diso<s n="n"/></l><r>liso<s n="n"/></r></p></e>
+      
+      <e><p><l>tali<s n="adj"/></l><r>lewu<s n="adj"/></r></p></e>
+      <e><p><l>kulu<s n="adj"/></l><r>kulungwa<s n="adj"/></r></p></e>
+      <e><p><l>mbiri<s n="adj"/></l><r>jinji<s n="adj"/></r></p></e>
+      <e><p><l>ena<s n="adj"/></l><r>ane<s n="adj"/></r></p></e>
+      <e><p><l>cepa<s n="adj"/></l><r>mnono<s n="adj"/></r></p></e>
+      <e><p><l>ina<s n="adj"/></l><r>ine<s n="adj"/></r></p></e>
+      <e><p><l>modzi<s n="adj"/></l><r>mo<s n="adj"/></r></p></e>
+      <e><p><l>wiri<s n="adj"/></l><r>ŵili<s n="adj"/></r></p></e>
+      <e><p><l>tatu<s n="adj"/></l><r>tatu<s n="adj"/></r></p></e>
+      <e><p><l>nayi<s n="adj"/></l><r>cece<s n="adj"/></r></p></e>
+      <e><p><l>sanu<s n="adj"/></l><r>sano<s n="adj"/></r></p></e>
+      <e><p><l>kumanja<s n="adj"/></l><r>kumlyo<s n="adj"/></r></p></e>
+      <e><p><l>kumanzere<s n="adj"/></l><r>kumciji<s n="adj"/></r></p></e>
+      <e><p><l>nenepa<s n="adj"/></l><r>kwimbala<s n="adj"/></r></p></e>
+      <e><p><l>khatamira<s n="adj"/></l><r>kandapala<s n="adj"/></r></p></e>
+      <e><p><l>lemera<s n="adj"/></l><r>sito<s n="adj"/></r></p></e>
+      <e><p><l>ng'ono<s n="adj"/></l><r>mwana<s n="adj"/></r></p></e>
+      <e><p><l>fupi<s n="adj"/></l><r>jipi<s n="adj"/></r></p></e>
+      <e><p><l>onda<s n="adj"/></l><r>mnono<s n="adj"/></r></p></e>
+      <e><p><l>onda<s n="adj"/></l><r>jepepala<s n="adj"/></r></p></e>
+      <e><p><l>moyo<s n="adj"/></l><r>wumi<s n="adj"/></r></p></e>
+      <e><p><l>fiira<s n="adj"/></l><r>cejewu<s n="adj"/></r></p></e>
+      <e><p><l>biriwira<s n="adj"/></l><r>wusamba<s n="adj"/></r></p></e>
+      <e><p><l>cikasu<s n="adj"/></l><r>kale<s n="adj"/></r></p></e>
+      <e><p><l>yera<s n="adj"/></l><r>swela<s n="adj"/></r></p></e>
+      <e><p><l>kuda<s n="adj"/></l><r>piliwu<s n="adj"/></r></p></e>
+      <e><p><l>tentha<s n="adj"/></l><r>tukutisye<s n="adj"/></r></p></e>
+      <e><p><l>zizira<s n="adj"/></l><r>sisisisi<s n="adj"/></r></p></e>
+      <e><p><l>dzadza<s n="adj"/></l><r>gumbale<s n="adj"/></r></p></e>
+      <e><p><l>makono<s n="adj"/></l><r>sambano<s n="adj"/></r></p></e>
+      <e><p><l>kale<s n="adj"/></l><r>kalambala<s n="adj"/></r></p></e>
+      <e><p><l>bwino<s n="adj"/></l><r>mbone<s n="adj"/></r></p></e>
+      <e><p><l>ipa<s n="adj"/></l><r>kusakala<s n="adj"/></r></p></e>
+      <e><p><l>ola<s n="adj"/></l><r>ola<s n="adj"/></r></p></e>
+      <e><p><l>da<s n="adj"/></l><r>ŵilile<s n="adj"/></r></p></e>
+      <e><p><l>ongoka<s n="adj"/></l><r>goloka<s n="adj"/></r></p></e>
+      <e><p><l>zungulira<s n="adj"/></l><r>lawundi<s n="adj"/></r></p></e>
+      <e><p><l>kuthwa<s n="adj"/></l><r>kutema<s n="adj"/></r></p></e>
+      <e><p><l>buntha<s n="adj"/></l><r>angatema<s n="adj"/></r></p></e>
+      <e><p><l>salala<s n="adj"/></l><r>tililika<s n="adj"/></r></p></e>
+      <e><p><l>nyowa<s n="adj"/></l><r>nyoŵe<s n="adj"/></r></p></e>
+      <e><p><l>uma<s n="adj"/></l><r>jumu<s n="adj"/></r></p></e>
+      <e><p><l>khoza<s n="adj"/></l><r>londola<s n="adj"/></r></p></e>
+      <e><p><l>yandikila<s n="adj"/></l><r>ŵandicila<s n="adj"/></r></p></e>
+      <e><p><l>talikila<s n="adj"/></l><r>talicila<s n="adj"/></r></p></e>
+      <e><p><l>wisi<s n="adj"/></l><r>ŵisi<s n="adj"/></r></p></e>
+      <e><p><l>kali<s n="adj"/></l><r>wukali<s n="adj"/></r></p></e>
+      <e><p><l>muna<s n="adj"/></l><r>lume<s n="adj"/></r></p></e>
+      <e><p><l>kazi<s n="adj"/></l><r>kongwe<s n="adj"/></r></p></e>
+      <e><p><l>ona<s n="adj"/></l><r>kuwona<s n="adj"/></r></p></e>
+      <e><p><l>bodza<s n="adj"/></l><r>wunami<s n="adj"/></r></p></e>
+      <e><p><l>kongola<s n="adj"/></l><r>kusalala<s n="adj"/></r></p></e>
+      <e><p><l>vuta<s n="adj"/></l><r>nonono<s n="adj"/></r></p></e>
+      
+      <e><p><l>ine<s n="prn"/></l><r>une<s n="prn"/></r></p></e>
+      <e><p><l>iwe<s n="prn"/></l><r>mwe<s n="prn"/></r></p></e>
+      <e><p><l>iye<s n="prn"/></l><r>ugwe<s n="prn"/></r></p></e>
+      <e><p><l>ife<s n="prn"/></l><r>uwe<s n="prn"/></r></p></e>
+      <e><p><l>inu<s n="prn"/></l><r>wawo<s n="prn"/></r></p></e>
+      <e><p><l>iwo<s n="prn"/></l><r>aŵo<s n="prn"/></r></p></e>
+      <e><p><l>iye<s n="prn"/><s n="nom"/></l><r>ugwe<s n="prn"/><s n="nom"/></r></p></e>
+      <e><p><l>iwo<s n="prn"/><s n="nom"/></l><r>aŵo<s n="prn"/><s n="nom"/></r></p></e>
+      <e><p><l>ico<s n="prn"/><s n="nom"/></l><r>awo<s n="prn"/><s n="nom"/></r></p></e>
+      <e><p><l>izo<s n="prn"/><s n="nom"/></l><r>ajo<s n="prn"/><s n="nom"/></r></p></e>
+      <e><p><l>ilo<s n="prn"/><s n="nom"/></l><r>alyo<s n="prn"/><s n="nom"/></r></p></e>
+      <e><p><l>iwo<s n="prn"/><s n="nom"/></l><r>ago<s n="prn"/><s n="nom"/></r></p></e>
+      <e><p><l>iwo<s n="prn"/><s n="nom"/></l><r>aco<s n="prn"/><s n="nom"/></r></p></e>
+      <e><p><l>iyo<s n="prn"/><s n="nom"/></l><r>ayo<s n="prn"/><s n="nom"/></r></p></e>
+      <e><p><l>iyo<s n="prn"/><s n="nom"/></l><r>ajo<s n="prn"/><s n="nom"/></r></p></e>
+      <e><p><l>izo<s n="prn"/><s n="nom"/></l><r>asyo<s n="prn"/><s n="nom"/></r></p></e>
+      <e><p><l>iko<s n="prn"/><s n="nom"/></l><r>ako<s n="prn"/><s n="nom"/></r></p></e>
+      <e><p><l>ito<s n="prn"/><s n="nom"/></l><r>ato<s n="prn"/><s n="nom"/></r></p></e>
+      <e><p><l>iwo<s n="prn"/><s n="nom"/></l><r>awo<s n="prn"/><s n="nom"/></r></p></e>
+      <e><p><l>iko<s n="prn"/><s n="nom"/></l><r>ako<s n="prn"/><s n="nom"/></r></p></e>
+      <e><p><l>ipo<s n="prn"/><s n="nom"/></l><r>apo<s n="prn"/><s n="nom"/></r></p></e>
+      <e><p><l>iko<s n="prn"/><s n="nom"/></l><r>ako<s n="prn"/><s n="nom"/></r></p></e>
+      <e><p><l>imo<s n="prn"/><s n="nom"/></l><r>amo<s n="prn"/><s n="nom"/></r></p></e>
+      
+   <!-- 
+      <e><p><l>ndi<s n="pr"/></l><r>ni<s n="pr"/></r></p></e>
+      <e><p><l>ndi<s n="cnjcoo"/></l><r>ni<s n="cnjcoo"/></r></p></e>
+   -->
+      <e><p><l>kapena<s n="cnjcoo"/></l><r>kapena<s n="cnjcoo"/></r></p></e>
+      
+      <e><p><l>wona<s n="vblex"/></l><r>wona<s n="vblex"/></r></p></e>
+      <e><p><l>panga<s n="vblex"/></l><r>tenda<s n="vblex"/></r></p></e>
+      <e><p><l>bzala<s n="vblex"/></l><r>panda<s n="vblex"/></r></p></e>
+      <e><p><l>limba<s n="vblex"/></l><r>limba<s n="vblex"/></r></p></e>
+      <e><p><l>mwa<s n="vblex"/></l><r>mwa<s n="vblex"/></r></p></e>
+      <e><p><l>dya<s n="vblex"/></l><r>lya<s n="vblex"/></r></p></e>
+      <e><p><l>luma<s n="vblex"/></l><r>luma<s n="vblex"/></r></p></e>
+      <e><p><l>yamwa<s n="vblex"/></l><r>kwemba<s n="vblex"/></r></p></e>
+      <e><p><l>psa<s n="vblex"/></l><r>pya<s n="vblex"/></r></p></e>
+      <e><p><l>lavula<s n="vblex"/></l><r>suna<s n="vblex"/></r></p></e>
+      <e><p><l>sanza<s n="vblex"/></l><r>tapika<s n="vblex"/></r></p></e>
+      <e><p><l>omba<s n="vblex"/></l><r>puga<s n="vblex"/></r></p></e>
+      <e><p><l>puma<s n="vblex"/></l><r>pumula<s n="vblex"/></r></p></e>
+      <e><p><l>seka<s n="vblex"/></l><r>seka<s n="vblex"/></r></p></e>
+      <e><p><l>ona<s n="vblex"/></l><r>wona<s n="vblex"/></r></p></e>
+      <e><p><l>mva<s n="vblex"/></l><r>pikana<s n="vblex"/></r></p></e>
+      <e><p><l>dziwa<s n="vblex"/></l><r>manyilila<s n="vblex"/></r></p></e>
+      <e><p><l>ganiza<s n="vblex"/></l><r>ganisya<s n="vblex"/></r></p></e>
+      <e><p><l>nunkha<s n="vblex"/></l><r>nunga<s n="vblex"/></r></p></e>
+      <e><p><l>opa<s n="vblex"/></l><r>jogopa<s n="vblex"/></r></p></e>
+      <e><p><l>gona<s n="vblex"/></l><r>gona<s n="vblex"/></r></p></e>
+      <e><p><l>khala<s n="vblex"/></l><r>tama<s n="vblex"/></r></p></e>
+      <e><p><l>fa<s n="vblex"/></l><r>wa<s n="vblex"/></r></p></e>
+      <e><p><l>pha<s n="vblex"/></l><r>wulaga<s n="vblex"/></r></p></e>
+      <e><p><l>menyana<s n="vblex"/></l><r>menyana<s n="vblex"/></r></p></e>
+      <e><p><l>saka<s n="vblex"/></l><r>sakula<s n="vblex"/></r></p></e>
+      <e><p><l>menya<s n="vblex"/></l><r>puta<s n="vblex"/></r></p></e>
+      <e><p><l>dula<s n="vblex"/></l><r>kata<s n="vblex"/></r></p></e>
+      <e><p><l>gawa<s n="vblex"/></l><r>gaŵa<s n="vblex"/></r></p></e>
+      <e><p><l>baya<s n="vblex"/></l><r>copa<s n="vblex"/></r></p></e>
+      <e><p><l>kanda<s n="vblex"/></l><r>mwaga<s n="vblex"/></r></p></e>
+      <e><p><l>kumba<s n="vblex"/></l><r>sola<s n="vblex"/></r></p></e>
+      <e><p><l>sambila<s n="vblex"/></l><r>ng'ambila<s n="vblex"/></r></p></e>
+      <e><p><l>uluka<s n="vblex"/></l><r>guluka<s n="vblex"/></r></p></e>
+      <e><p><l>yenda<s n="vblex"/></l><r>jenda<s n="vblex"/></r></p></e>
+      <e><p><l>bwera<s n="vblex"/></l><r>yika<s n="vblex"/></r></p></e>
+      <e><p><l>khala<s n="vblex"/></l><r>tama<s n="vblex"/></r></p></e>
+      <e><p><l>ima<s n="vblex"/></l><r>jima<s n="vblex"/></r></p></e>
+      <e><p><l>khota<s n="vblex"/></l><r>kota<s n="vblex"/></r></p></e>
+      <e><p><l>gwa<s n="vblex"/></l><r>gwa<s n="vblex"/></r></p></e>
+      <e><p><l>patsa<s n="vblex"/></l><r>pa<s n="vblex"/></r></p></e>
+      <e><p><l>gwira<s n="vblex"/></l><r>kamula<s n="vblex"/></r></p></e>
+      <e><p><l>finya<s n="vblex"/></l><r>minya<s n="vblex"/></r></p></e>
+      <e><p><l>sisita<s n="vblex"/></l><r>mwaga<s n="vblex"/></r></p></e>
+      <e><p><l>capa<s n="vblex"/></l><r>capa<s n="vblex"/></r></p></e>
+      <e><p><l>pukuta<s n="vblex"/></l><r>pukuta<s n="vblex"/></r></p></e>
+      <e><p><l>koka<s n="vblex"/></l><r>wuta<s n="vblex"/></r></p></e>
+      <e><p><l>kankha<s n="vblex"/></l><r>tuta<s n="vblex"/></r></p></e>
+      <e><p><l>ponya<s n="vblex"/></l><r>ponya<s n="vblex"/></r></p></e>
+      <e><p><l>manga<s n="vblex"/></l><r>taŵa<s n="vblex"/></r></p></e>
+      <e><p><l>soka<s n="vblex"/></l><r>tota<s n="vblex"/></r></p></e>
+      <e><p><l>werenga<s n="vblex"/></l><r>ŵalanga<s n="vblex"/></r></p></e>
+      <e><p><l>nena<s n="vblex"/></l><r>sala<s n="vblex"/></r></p></e>
+      <e><p><l>imba<s n="vblex"/></l><r>jimba<s n="vblex"/></r></p></e>
+      <e><p><l>sewera<s n="vblex"/></l><r>ng'anda<s n="vblex"/></r></p></e>
+      <e><p><l>yandama<s n="vblex"/></l><r>jajaŵala<s n="vblex"/></r></p></e>
+      <e><p><l>yenda<s n="vblex"/></l><r>jilima<s n="vblex"/></r></p></e>
+      <e><p><l>uma<s n="vblex"/></l><r>jumula<s n="vblex"/></r></p></e>
+      <e><p><l>tupa<s n="vblex"/></l><r>yimba<s n="vblex"/></r></p></e>
+      <e><p><l>ndi<s n="vblex"/></l><r>li<s n="vblex"/></r></p></e>
+      <e><p><l>li<s n="vblex"/></l><r>li<s n="vblex"/></r></p></e>
+                  
       <e><re>[.\?;:!…¿¶]</re><p><l><s n="sent"/></l><r><s n="sent"/></r></p></e>
       <e><re>,</re>          <p><l><s n="cm"/></l>  <r><s n="cm"/></r></p></e>
    </section>
@@ -108,7 +355,6 @@
 
 <!--
 Resources:
-    https://wiki.apertium.org/wiki/Bilingual_dictionary
-    https://wiki.apertium.org/wiki/Apertium_New_Language_Pair_HOWTO#Bilingual_dictionary
-    https://wiki.apertium.org/wiki/List_of_symbols
+    http://wiki.apertium.org/wiki/Bilingual_dictionary
+    http://wiki.apertium.org/wiki/Apertium_New_Language_Pair_HOWTO#Bilingual_dictionary
 -->
