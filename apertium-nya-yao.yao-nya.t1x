@@ -1,32 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <transfer default="chunk">
-  <section-def-cats>
-    <def-cat n="nom">
-      <cat-item tags="n.*"/>
-    </def-cat>
+ <section-def-cats>
     <def-cat n="sent">
       <cat-item tags="sent"/>
+    </def-cat>
+
+    <def-cat n="noun">
+      <cat-item tags="n.*"/>
+    </def-cat>
+    
+    <def-cat n="adjective">
+      <cat-item tags="adj.*"/>
     </def-cat>
   </section-def-cats>
 
   <section-def-attrs>
-    <def-attr n="a_cas">
-      <attr-item tags="nom"/>
+    <def-attr n="type_word">
+      <attr-item tags="n"/>
+      <attr-item tags="pr"/>
+      <attr-item tags="v"/>
+      <attr-item tags="adj"/>
+      <attr-item tags="cop"/>
+    </def-attr>
+
+    <def-attr n="noun_class">
+        <attr-item tags="cl1"/>
+        <attr-item tags="cl1a"/>
+        <attr-item tags="cl3"/>
+        <attr-item tags="cl5"/>
+        <attr-item tags="cl7"/>
+        <attr-item tags="cl9"/>
+        <attr-item tags="cl9a"/>
+        <attr-item tags="cl11"/>
+        <attr-item tags="cl12"/>
+        <attr-item tags="cl14"/>
+        <attr-item tags="cl15"/>
+        <attr-item tags="cl16"/>
+        <attr-item tags="cl17"/>
+        <attr-item tags="cl18"/>
+    </def-attr>
+
+    <def-attr n="number">
+      <attr-item tags="sg"/>
+      <attr-item tags="pl"/>
+      <attr-item tags="sp"/>
     </def-attr>
   </section-def-attrs>
-
-  <section-def-vars>
-    <def-var n="number"/>
-  </section-def-vars>
-
-  <section-def-macros>
-    <def-macro n="test" npar="1">
-          <let>
-            <var n="number"/>
-            <lit v=""/>
-          </let>
-    </def-macro>
-  </section-def-macros>
 
   <section-rules>
     <rule comment="REGLA: SENT">
@@ -46,15 +65,90 @@
         </out>
       </action>
     </rule>
+
+    <rule comment="basic adjective transfer">
+       <pattern>
+          <pattern-item n="noun"/>
+          <pattern-item n="adjective"/>
+       </pattern>
+       <action>
+	<choose>
+	  <when>
+	    <test>
+		<or>
+		  <equal>
+		    <clip pos="2" side="tl" part="noun_class"/>
+		    <lit-tag v="cl12"/>
+		  </equal>
+		  <equal>
+		    <clip pos="2" side="tl" part="noun_class"/>
+		    <lit-tag v="cl16"/>
+		  </equal>
+		  <equal>
+		    <clip pos="2" side="tl" part="noun_class"/>
+		    <lit-tag v="cl17"/>
+		  </equal>
+		  <equal>
+		    <clip pos="2" side="tl" part="noun_class"/>
+		    <lit-tag v="cl18"/>
+		  </equal>		  
+		</or>
+	    </test>
+	    <out> 
+            <chunk name="nominal2" case="caseFirstWord">
+               <tags>
+                  <tag><lit-tag v ="nominal2" /></tag>
+               </tags>
+              <lu>
+                <clip pos="1" side="tl" part="lem"/>
+                <clip pos="1" side="tl" part="type_word"/>
+                <clip pos="1" side="tl" part="noun_class"/>
+                <clip pos="2" side="tl" part="noun_class"/>
+                <clip pos="2" side="tl" part="number"/>
+              </lu>
+              <b />
+              <lu>
+                <clip pos="2" side="tl" part="lem"/>
+                <clip pos="2" side="tl" part="type_word"/>
+                <clip pos="2" side="tl" part="number"/>
+                <clip pos="2" side="tl" part="noun_class"/>
+              </lu>
+            </chunk>
+	    </out>
+	  </when>
+	  <otherwise>
+	    <out>
+            <chunk name="nominal" case="caseFirstWord">
+               <tags>
+                  <tag><lit-tag v ="nominal" /></tag>
+               </tags>
+              <lu>
+                <clip pos="1" side="tl" part="lem"/>
+                <clip pos="1" side="tl" part="type_word"/>
+                <clip pos="1" side="tl" part="noun_class"/>
+                <clip pos="1" side="tl" part="number"/>
+              </lu>
+              <b />
+              <lu>
+                <clip pos="2" side="tl" part="lem"/>
+                <clip pos="2" side="tl" part="type_word"/>
+                <clip pos="1" side="tl" part="number"/>
+                <clip pos="1" side="tl" part="noun_class"/>
+              </lu>
+            </chunk>   
+	    </out>
+	  </otherwise>
+	</choose>
+        </action>
+    </rule>
   </section-rules>
 </transfer>
 
 <!--
 Resources:
-    http://wiki.apertium.org/wiki/Chunking:_A_full_example
-    http://wiki.apertium.org/wiki/Chunking
-    http://wiki.apertium.org/wiki/Apertium_New_Language_Pair_HOWTO#Transfer_rules
-    http://wiki.apertium.org/wiki/A_long_introduction_to_transfer_rules
-    http://wiki.apertium.org/wiki/Transfer#Adding_structural_transfer_.28grammar.29_rules
+    https://wiki.apertium.org/wiki/Chunking:_A_full_example
+    https://wiki.apertium.org/wiki/Chunking
+    https://wiki.apertium.org/wiki/Apertium_New_Language_Pair_HOWTO#Transfer_rules
+    https://wiki.apertium.org/wiki/A_long_introduction_to_transfer_rules
+    https://wiki.apertium.org/wiki/Transfer#Adding_structural_transfer_.28grammar.29_rules
 -->
-
