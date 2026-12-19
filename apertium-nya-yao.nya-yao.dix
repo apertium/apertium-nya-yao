@@ -167,7 +167,7 @@
       <e><p><l>mimba<s n="n"/><s n="cl9"/></l><r>lutumbo<s n="n"/><s n="cl11"/></r></p></e>
       <e><p><l>ciwindi<s n="n"/><s n="cl7"/></l><r>litoga<s n="n"/><s n="cl5"/></r></p></e>
       <e><p><l>dzuwa<s n="n"/><s n="cl5"/></l><r>lyuŵa<s n="n"/><s n="cl5"/></r></p></e>
-      <e><p><l>madzi<s n="n"/><s n="cl5"/></l><r>mesi<s n="n"/><s n="cl9"/></r></p></e>
+      <e><p><l>madzi<s n="n"/><s n="cl5"/></l><r>mesi<s n="n"/><s n="cl5"/></r></p></e>
       <e><p><l>mwezi<s n="n"/><s n="cl3"/></l><r>mwesi<s n="n"/><s n="cl3"/></r></p></e>
       <e><p><l>mtsinje<s n="n"/><s n="cl3"/></l><r>lusulo<s n="n"/><s n="cl11"/></r></p></e>
       <e><p><l>mcere<s n="n"/><s n="cl3"/></l><r>njete<s n="n"/><s n="cl9"/></r></p></e>
@@ -211,8 +211,8 @@
       <e><p><l>modzi<s n="adj"/></l><r>mo<s n="adj"/></r></p></e>
       <e><p><l>wiri<s n="adj"/></l><r>ŵili<s n="adj"/></r></p></e>
       <e><p><l>tatu<s n="adj"/></l><r>tatu<s n="adj"/></r></p></e>
-      <e><p><l>nayi<s n="adj"/></l><r>cece<s n="adj"/></r></p></e>
-      <e><p><l>sanu<s n="adj"/></l><r>sano<s n="adj"/></r></p></e>
+      <e><p><l>nayi<s n="adj"/></l><r>mcece<s n="adj"/></r></p></e>
+      <e><p><l>sanu<s n="adj"/></l><r>msano<s n="adj"/></r></p></e>
       <e><p><l>kumanja<s n="adj"/></l><r>kumlyo<s n="adj"/></r></p></e>
       <e><p><l>kumanzere<s n="adj"/></l><r>kumciji<s n="adj"/></r></p></e>
       <e><p><l>nenepa<s n="adj"/></l><r>kwimbala<s n="adj"/></r></p></e>
@@ -227,26 +227,26 @@
       <e><p><l>biriwira<s n="adj"/></l><r>wusamba<s n="adj"/></r></p></e>
       <e><p><l>cikasu<s n="adj"/></l><r>kale<s n="adj"/></r></p></e>
       <e><p><l>yera<s n="adj"/></l><r>swela<s n="adj"/></r></p></e>
-      <e><p><l>kuda<s n="adj"/></l><r>piliwu<s n="adj"/></r></p></e>
-      <e><p><l>tentha<s n="adj"/></l><r>tukutisye<s n="adj"/></r></p></e>
+      <e><p><l>kuda<s n="adj"/></l><r>ŵilile<s n="adj"/></r></p></e>
+      <e><p><l>tentha<s n="adj"/></l><r>kutukutila<s n="adj"/></r></p></e>
       <e><p><l>zizira<s n="adj"/></l><r>kusisima<s n="adj"/></r></p></e>
       <e><p><l>dzadza<s n="adj"/></l><r>gumbale<s n="adj"/></r></p></e>
       <e><p><l>makono<s n="adj"/></l><r>sambano<s n="adj"/></r></p></e>
       <e><p><l>kale<s n="adj"/></l><r>kala<s n="adj"/></r></p></e>
       <e><p><l>bwino<s n="adj"/></l><r>mbone<s n="adj"/></r></p></e>
       <e><p><l>ipa<s n="adj"/></l><r>kusakala<s n="adj"/></r></p></e>
-      <e><p><l>ola<s n="adj"/></l><r>ola<s n="adj"/></r></p></e>
+      <e><p><l>ola<s n="adj"/></l><r>wole<s n="adj"/></r></p></e>
       <e><p><l>da<s n="adj"/></l><r>ŵilile<s n="adj"/></r></p></e>
       <e><p><l>ongoka<s n="adj"/></l><r>goloka<s n="adj"/></r></p></e>
       <e><p><l>zungulira<s n="adj"/></l><r>lawundi<s n="adj"/></r></p></e>
       <e><p><l>kuthwa<s n="adj"/></l><r>kutema<s n="adj"/></r></p></e>
-      <e><p><l>buntha<s n="adj"/></l><r>angatema<s n="adj"/></r></p></e>
-      <e><p><l>salala<s n="adj"/></l><r>tililika<s n="adj"/></r></p></e>
+      <e><p><l>buntha<s n="adj"/></l><r>ngatema<s n="adj"/></r></p></e>
+      <e><p><l>salala<s n="adj"/></l><r>kutililika<s n="adj"/></r></p></e>
       <e><p><l>nyowa<s n="adj"/></l><r>nyoŵe<s n="adj"/></r></p></e>
       <e><p><l>uma<s n="adj"/></l><r>jumu<s n="adj"/></r></p></e>
-      <e><p><l>khoza<s n="adj"/></l><r>londola<s n="adj"/></r></p></e>
+      <e><p><l>khoza<s n="adj"/></l><r>kulondola<s n="adj"/></r></p></e>
       <e><p><l>yandikila<s n="adj"/></l><r>ŵandicile<s n="adj"/></r></p></e>
-      <e><p><l>talikila<s n="adj"/></l><r>talicila<s n="adj"/></r></p></e>
+      <e><p><l>talikila<s n="adj"/></l><r>kutalicila<s n="adj"/></r></p></e>
       <e><p><l>wisi<s n="adj"/></l><r>ŵisi<s n="adj"/></r></p></e>
       <e><p><l>ukali<s n="adj"/></l><r>wukali<s n="adj"/></r></p></e>
       <e><p><l>muna<s n="adj"/></l><r>lume<s n="adj"/></r></p></e>
@@ -280,9 +280,10 @@
       <e><p><l>iko<s n="prn"/><s n="nom"/></l><r>ako<s n="prn"/><s n="nom"/></r></p></e>
       <e><p><l>imo<s n="prn"/><s n="nom"/></l><r>amo<s n="prn"/><s n="nom"/></r></p></e>
       
-   <!-- 
       <e><p><l>ndi<s n="pr"/></l><r>ni<s n="pr"/></r></p></e>
+   <!-- 
       <e><p><l>ndi<s n="cnjcoo"/></l><r>ni<s n="cnjcoo"/></r></p></e>
+      <e><p><l>ndi<s n="vblex"/></l><r>li<s n="vblex"/></r></p></e>
    -->
       <e><p><l>kapena<s n="cnjcoo"/></l><r>kapena<s n="cnjcoo"/></r></p></e>
       
@@ -345,7 +346,6 @@
       <e><p><l>yenda<s n="vblex"/></l><r>jilima<s n="vblex"/></r></p></e>
       <e><p><l>uma<s n="vblex"/></l><r>jumula<s n="vblex"/></r></p></e>
       <e><p><l>tupa<s n="vblex"/></l><r>yimba<s n="vblex"/></r></p></e>
-      <e><p><l>ndi<s n="vblex"/></l><r>li<s n="vblex"/></r></p></e>
       <e><p><l>li<s n="vblex"/></l><r>li<s n="vblex"/></r></p></e>
                   
       <e><re>[.\?;:!…¿¶]</re><p><l><s n="sent"/></l><r><s n="sent"/></r></p></e>
